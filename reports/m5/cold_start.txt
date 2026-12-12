@@ -1,0 +1,2 @@
+cold start: HTTP 200 en 3.222587 s
+warm: HTTP 200 en 0.003717 s
