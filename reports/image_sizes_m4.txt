@@ -1,0 +1,4 @@
+REPOSITORY:TAG          SIZE
+scoring-api:bentoml     1.44GB
+scoring-api:optimized   535MB
+scoring-api:naive       2.23GB
